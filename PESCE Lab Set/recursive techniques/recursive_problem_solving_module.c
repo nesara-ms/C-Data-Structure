@@ -1,7 +1,7 @@
 //Design and develop a recursive problem-solving module to demonstrate the application of recursion in solving computational problems used in mathematical modelling and system simulations. Implement the following operations using recursive techniques:
-//1. Disk Movement Automation System (Tower of Hanoi): Simulate the movement of disks between three pegs using the Tower of Hanoi algorithm. The objective is to move n disks from the source peg to the destination peg using an auxiliary peg while following the recursive strategy and minimum movement constraints.
-//2. Traffic Signal Timing Synchronization (GCD of Two Numbers): Develop a recursive solution to calculate the GCD of two traffic signal cycles to determine the common interval at which two signals synchronize.
-//3. Recursive Data Analysis (Finding Largest Element in a Dataset): Implement a recursive approach to determine the largest value among n elements in a dataset such as sensor readings or examination scores. The solution should process the dataset recursively without using loops or sorting functions 
+//1. Disk Movement Automation System (Tower of Hanoi) : Simulate the movement of disks between three pegs using the Tower of Hanoi algorithm. The objective is to move n disks from the source peg to the destination peg using an auxiliary peg while following the recursive strategy and minimum movement constraints.
+//2. Traffic Signal Timing Synchronization (GCD of Two Numbers) : Develop a recursive solution to calculate the GCD of two traffic signal cycles to determine the common interval at which two signals synchronize.
+//3. Recursive Data Analysis (Finding Largest Element in a Dataset) : Implement a recursive approach to determine the largest value among n elements in a dataset such as sensor readings or examination scores. The solution should process the dataset recursively without using loops or sorting functions 
 
 #include<stdio.h>
 #include<conio.h>
